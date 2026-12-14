@@ -1,0 +1,39 @@
+{
+  "replaycrawl": 1,
+  "key": "7ef56b4342660adc",
+  "method": "POST",
+  "path": "/v2/crawl",
+  "request": {
+    "query": "",
+    "body": {
+      "url": "https://docs.firecrawl.dev",
+      "ignoreQueryParameters": false,
+      "deduplicateSimilarURLs": true,
+      "crawlEntireDomain": false,
+      "allowExternalLinks": false,
+      "allowSubdomains": false,
+      "ignoreRobotsTxt": false,
+      "regexOnFullURL": false,
+      "zeroDataRetention": false,
+      "limit": 1,
+      "origin": "python-sdk@4.62.0"
+    }
+  },
+  "exchanges": [
+    {
+      "response": {
+        "status": 200,
+        "content_type": "application/json",
+        "body": {
+          "json": {
+            "success": true,
+            "id": "1d80d5ab-1af3-4a0b-9223-efe107132782",
+            "url": "http://127.0.0.1:3002/v2/crawl/1d80d5ab-1af3-4a0b-9223-efe107132782"
+          }
+        }
+      },
+      "recorded_at": "2026-12-14T19:42:19Z",
+      "upstream": "http://127.0.0.1:3002"
+    }
+  ]
+}

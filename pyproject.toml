@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "replaycrawl"
+version = "0.1.0"
+description = "Record and replay Firecrawl API responses for offline, credit-free tests"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Nicola Destro" }]
+keywords = ["firecrawl", "testing", "record", "replay", "vcr", "cassette"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Homepage = "https://github.com/Trisert/replaycrawl"
+Issues = "https://github.com/Trisert/replaycrawl/issues"
+
+[project.scripts]
+replaycrawl = "replaycrawl.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest>=8", "firecrawl>=4.62"]
+
+[tool.setuptools]
+packages = ["replaycrawl"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

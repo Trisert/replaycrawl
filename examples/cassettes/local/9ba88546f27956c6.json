@@ -1,0 +1,47 @@
+{
+  "replaycrawl": 1,
+  "key": "9ba88546f27956c6",
+  "method": "POST",
+  "path": "/v2/map",
+  "request": {
+    "query": "",
+    "body": {
+      "url": "https://docs.firecrawl.dev",
+      "sitemap": "include",
+      "limit": 5,
+      "origin": "python-sdk@4.62.0"
+    }
+  },
+  "exchanges": [
+    {
+      "response": {
+        "status": 200,
+        "content_type": "application/json",
+        "body": {
+          "json": {
+            "success": true,
+            "links": [
+              {
+                "url": "https://docs.firecrawl.dev/advanced-scraping-guide"
+              },
+              {
+                "url": "https://docs.firecrawl.dev/ai-onboarding"
+              },
+              {
+                "url": "https://docs.firecrawl.dev/ai-onboarding/agent-auth"
+              },
+              {
+                "url": "https://docs.firecrawl.dev/api-reference/endpoint/activity"
+              },
+              {
+                "url": "https://docs.firecrawl.dev/api-reference/endpoint/agent"
+              }
+            ]
+          }
+        }
+      },
+      "recorded_at": "2026-12-14T19:42:19Z",
+      "upstream": "http://127.0.0.1:3002"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "replaycrawl": 1,
+  "key": "ca19d2650426025c",
+  "method": "GET",
+  "path": "/v2/crawl/1d80d5ab-1af3-4a0b-9223-efe107132782",
+  "request": {
+    "query": "",
+    "body": null
+  },
+  "exchanges": [
+    {
+      "response": {
+        "status": 200,
+        "content_type": "application/json",
+        "body": {
+          "json": {
+            "success": true,
+            "status": "scraping",
+            "total": 0,
+            "completed": 0,
+            "creditsUsed": 0,
+            "expiresInSeconds": 3599,
+            "errors": [],
+            "data": []
+          }
+        }
+      },
+      "recorded_at": "2026-12-14T19:42:19Z",
+      "upstream": "http://127.0.0.1:3002"
+    },
+    {
+      "response": {
+        "status": 200,
+        "content_type": "application/json",
+        "body": {
+          "json": {
+            "success": true,
+            "status": "scraping",
+            "total": 0,
+            "completed": 0,
+            "creditsUsed": 0,
+            "expiresInSeconds": 3597,
+            "errors": [],
+            "data": []
+          }
+        }
+      },
+      "recorded_at": "2026-12-14T19:42:21Z",
+      "upstream": "http://127.0.0.1:3002"
+    },
+    {
+      "response": {
+        "status": 200,
+        "content_type": "application/json",
+        "body": {
+          "json": {
+            "success": true,
+            "status": "scraping",
+            "total": 0,
+            "completed": 0,
+            "creditsUsed": 0,
+            "expiresInSeconds": 3595,
+            "errors": [],
+            "data": []
+          }
+        }
+      },
+      "recorded_at": "2026-12-14T19:42:23Z",
+      "upstream": "http://127.0.0.1:3002"
+    },
+    {
+      "response": {
+        "status": 200,
+        "content_type": "application/json",
+        "body": {
+          "json": {
+            "success": true,
+            "status": "completed",
+            "total": 1,
+            "completed": 1,
+            "creditsUsed": 0,
+            "expiresInSeconds": 3593,
+            "errors": [],
+            "data": [
+              {
+                "metadata": {
+                  "title": "Introduction | Firecrawl",
+                  "og:type": "website",
+                  "agent:endpoint": "https://docs.firecrawl.dev/.well-known/search?q={query}",
+                  "generator": "Mintlify",
+                  "og:image:width": "1200",
+                  "msapplication-TileColor": "#000",
+                  "twitter:image:width": "1200",
+                  "ogDescription": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+                  "google-site-verification": "Y83UZz1dXMKuT59lnLY_7umo6LJorqIwuP_2rFX6_eE",
+                  "ogImage": "https://firecrawl.mintlify.site/_mintlify/api/og/v2?division=Get+Started&title=Introduction&description=Firecrawl+is+the+knowledge+infrastructure+to+make+your+agents+smarter.+It+connects+your+agents+to+the+web%2C+and+to+Alexandria%2C+our+library+of+everything+else.&theme=6686a97727e4f15703abe779&signature=90762921f506b708900be527f8ce4927aa966c56dcbf9069c3a77b611cd48899",
+                  "twitter:card": "summary_large_image",
+                  "msapplication-config": "/mintlify-assets/_mintlify/favicons/firecrawl/XqnL63rz4lpKQF4P/_generated/favicon/browserconfig.xml",
+                  "apple-mobile-web-app-title": "Firecrawl Docs",
+                  "ogTitle": "Introduction | Firecrawl",
+                  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+                  "twitter:description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+                  "og:image": "https://firecrawl.mintlify.site/_mintlify/api/og/v2?division=Get+Started&title=Introduction&description=Firecrawl+is+the+knowledge+infrastructure+to+make+your+agents+smarter.+It+connects+your+agents+to+the+web%2C+and+to+Alexandria%2C+our+library+of+everything+else.&theme=6686a97727e4f15703abe779&signature=90762921f506b708900be527f8ce4927aa966c56dcbf9069c3a77b611cd48899",
+                  "og:image:height": "630",
+                  "ogUrl": "https://docs.firecrawl.dev/introduction",
+                  "favicon": "/mintlify-assets/_mintlify/favicons/firecrawl/XqnL63rz4lpKQF4P/_generated/favicon/android-chrome-192x192.png",
+                  "twitter:image:height": "630",
+                  "twitter:title": "Introduction | Firecrawl",
+                  "agent:instructions": "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.",
+                  "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+                  "agent:documentation": "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/",
+                  "og:url": "https://docs.firecrawl.dev/introduction",
+                  "og:description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+                  "agent:method": "GET",
+                  "language": "en",
+                  "ogSiteName": "Firecrawl Docs",
+                  "og:title": "Introduction | Firecrawl",
+                  "twitter:image": "https://firecrawl.mintlify.site/_mintlify/api/og/v2?division=Get+Started&title=Introduction&description=Firecrawl+is+the+knowledge+infrastructure+to+make+your+agents+smarter.+It+connects+your+agents+to+the+web%2C+and+to+Alexandria%2C+our+library+of+everything+else.&theme=6686a97727e4f15703abe779&signature=90762921f506b708900be527f8ce4927aa966c56dcbf9069c3a77b611cd48899",
+                  "application-name": "Firecrawl Docs",
+                  "og:site_name": "Firecrawl Docs",
+                  "sourceURL": "https://docs.firecrawl.dev/",
+                  "url": "https://docs.firecrawl.dev/introduction",
+                  "statusCode": 200,
+                  "contentType": "text/html",
+                  "engine": "local-browser",
+                  "creditsUsed": 0
+                },
+                "markdown": "> ## Documentation Index\n>\n> Fetch the complete documentation index at: [/llms.txt](https://docs.firecrawl.dev/llms.txt)\n>\n> Use this file to discover all available pages before exploring further.\n\n[Skip to main content](https://docs.firecrawl.dev/introduction#content-area)\n\nGet Started\n\n# Introduction\n\nCopy pageCopy page\n\nFirecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.\n\nCopy pageCopy page\n\nFirecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In [Alexandria](https://docs.firecrawl.dev/features/alexandria), it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It’s one account and one key, and it works in the tools you already use. Connect through the [MCP server](https://docs.firecrawl.dev/mcp-server), the [CLI](https://docs.firecrawl.dev/sdks/cli), the [SDKs](https://docs.firecrawl.dev/sdks/overview) or the [API](https://docs.firecrawl.dev/api-reference/v2-introduction), all with one key. In Alexandria, discover a data tool, check its inputs and price, then run it.\n\n## Get started\n\n### Set up Firecrawl MCP\n\nSign in via browser.\n\n[See all setup options](https://docs.firecrawl.dev/mcp-server/oauth)\n\n![](https://docs.firecrawl.dev/images/agent-clients/codex.svg)**ChatGPT & Codex**Install plugin![](https://docs.firecrawl.dev/images/agent-clients/claude-code.svg)**Claude & Claude Code**Install plugin![](https://docs.firecrawl.dev/images/agent-clients/cursor.svg)**Cursor**One click![](https://docs.firecrawl.dev/images/agent-clients/opencode.svg)**OpenCode**Copy config![](https://docs.firecrawl.dev/images/agent-clients/droid.svg)**Droid**Run in terminal\n\nInstall the Firecrawl plugin, or use the command below for a direct MCP connection.\n\n[![](https://docs.firecrawl.dev/images/agent-clients/codex.svg)Add to ChatGPT & Codex](https://chatgpt.com/plugins/plugin_asdk_app_6a314a73f8ac819195b0d55e36b9c609?q=firecrawl)\n\n$`codex mcp add firecrawl --url https://mcp.firecrawl.dev/v2/mcp-oauth && codex mcp login firecrawl`\n\nCopy\n\nThen enter `/mcp` in Codex CLI and confirm **firecrawl** is connected.\n\nInstall the Firecrawl plugin, or use the command below for a direct MCP connection.\n\n[![](https://docs.firecrawl.dev/images/agent-clients/claude-code.svg)Add to Claude & Claude Code](https://claude.com/plugins/firecrawl)\n\n$`claude mcp add --transport http firecrawl https://mcp.firecrawl.dev/v2/mcp-oauth`\n\nCopy\n\nThen enter `/mcp` in Claude Code and complete the browser sign-in.\n\nInstall the hosted MCP server in one click, or copy the configuration below.\n\n[![](https://docs.firecrawl.dev/images/agent-clients/cursor.svg)Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=firecrawl&config=eyJ1cmwiOiJodHRwczovL21jcC5maXJlY3Jhd2wuZGV2L3YyL21jcC1vYXV0aCJ9)\n\nmcp.jsonCopy\n\n```\n{\n  \"mcpServers\": {\n    \"firecrawl\": {\n      \"url\": \"https://mcp.firecrawl.dev/v2/mcp-oauth\"\n    }\n  }\n}\n```\n\nOpen **Cursor Settings**, select **MCP**, and complete the Firecrawl sign-in.\n\nAdd this remote server configuration to your global or project config. OpenCode opens Firecrawl in your browser on first use.\n\nopencode.jsonCopy\n\n```\n{\n  \"$schema\": \"https://opencode.ai/config.json\",\n  \"mcp\": {\n    \"firecrawl\": {\n      \"type\": \"remote\",\n      \"url\": \"https://mcp.firecrawl.dev/v2/mcp-oauth\",\n      \"enabled\": true\n    }\n  }\n}\n```\n\nSign in and approve access, then confirm **firecrawl** is connected.\n\nRun this in your terminal to add Firecrawl as a remote MCP server in Factory Droid.\n\n$`droid mcp add firecrawl https://mcp.firecrawl.dev/v2/mcp-oauth --type http`\n\nCopy\n\nThen enter `/mcp` in Droid and complete the Firecrawl sign-in.\n\nUsing another MCP client? Point it at:\n\n`https://mcp.firecrawl.dev/v2/mcp-oauth`\n\nCopy\n\n### Build directly with the API\n\nScrape your first page now. No account or API key is required for this request.\n\ncURL\n\n```\n# No API key needed to get started — add -H \"Authorization: Bearer $FIRECRAWL_API_KEY\" for higher rate limits:\ncurl -s -X POST \"https://api.firecrawl.dev/v2/scrape\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"url\": \"https://firecrawl.dev\",\n    \"formats\": [\"markdown\", \"html\"]\n  }'\n```\n\nAdd an [API key](https://www.firecrawl.dev/app/api-keys) when you need higher limits. See the [Python SDK](https://docs.firecrawl.dev/sdks/python), [Node SDK](https://docs.firecrawl.dev/sdks/node), or [API reference](https://docs.firecrawl.dev/api-reference/endpoint/scrape) to build it into your application.\n\n## Other ways to get started\n\n### Install the Firecrawl CLI\n\nOne command installs the Firecrawl CLI, authenticates in your browser, and adds skills to every detected coding agent.\n\n```\nnpx -y firecrawl-cli@latest init --all --browser\n```\n\nRestart your coding agent after setup so it can discover the new skills. See [CLI](https://docs.firecrawl.dev/sdks/cli) for the full setup.\n\n### Set up with an agent\n\nProvide your agent with this Firecrawl setup prompt, or see [all MCP setup options](https://docs.firecrawl.dev/mcp-server).\n\nSetup for agents\n\n**For AI agents:** Use [llms.txt](https://docs.firecrawl.dev/llms.txt) for an index of the documentation, or [llms-full.txt](https://docs.firecrawl.dev/llms-full.txt) for the full text.\n\n### Build and test directly\n\n## Get your API key\n\nCreate a free account for direct API access and higher limits\n\n## Try it in the Playground\n\nTest Firecrawl in the browser without writing code\n\n---\n\n## What can Firecrawl do?\n\nThe web and Alexandria, with one API key. **The web.** Search, scrape and interact with any page.\n\n## Search\n\nSearch the web and get full page content from results.\n\n## Scrape\n\nAny URL as Markdown, HTML or structured JSON.\n\n## Interact\n\nKeep working with a page. Click, fill forms, go deeper.\n\n**Alexandria.** Data providers your agent can call, from company filings to court records.\n\n## Alexandria\n\nDiscover a data tool, check its inputs and price, then run it.\n\n### Why Firecrawl?\n\n- **Clean output**: Markdown, structured JSON, screenshots and more.\n- **Handles the hard parts**: JavaScript rendering, retries and dynamic content, and it respects robots.txt.\n- **From the source**: When a data provider has the answer, Alexandria returns structured records with a link to where they came from.\n- **Works where your agent works**: The [MCP server](https://docs.firecrawl.dev/mcp-server), [CLI](https://docs.firecrawl.dev/sdks/cli), [SDKs](https://docs.firecrawl.dev/sdks/overview) and [API](https://docs.firecrawl.dev/api-reference/v2-introduction) all use the same key.\n- **Open source**: Read the code, run it locally or [self-host it](https://docs.firecrawl.dev/contributing/open-source-or-cloud).\n\nBounty: 5,000 credit reward for solid feedback on Alexandria\n\nTo qualify, complete a high-signal interview (thoughtful, concrete use cases, etc) with our Firecrawl Feedback Assistant. Only takes a few minutes, can be stopped at any time, and is both human/agent-friendly (just paste the link into your agentic harness!). Haven’t used Alexandria yet? Your take still counts.\n\n[Start the interview](https://www.firecrawl.dev/survey/uilpn?src=docs-alexandria)\n\nInclude your email to be eligible. Interviews are reviewed for quality at the end of each week.\n\n---\n\n## Search\n\nSearch the web and get full page content from results in one call. See the [Search feature docs](https://docs.firecrawl.dev/features/search) for all options.\n\nPython\n\nNode\n\ncURL\n\nCLI\n\n```\nfrom firecrawl import Firecrawl\n\nfirecrawl = Firecrawl(\n  # No API key needed to get started — add one for higher rate limits:\n  # api_key=\"fc-YOUR-API-KEY\",\n)\n\nresults = firecrawl.search(\n    query=\"firecrawl\",\n    limit=3,\n)\nprint(results)\n```\n\n```\nimport { Firecrawl } from 'firecrawl';\n\nconst firecrawl = new Firecrawl({\n  // No API key needed to get started — add one for higher rate limits:\n  // apiKey: \"fc-YOUR-API-KEY\",\n});\n\nconst results = await firecrawl.search('firecrawl', {\n  limit: 3,\n  scrapeOptions: { formats: ['markdown'] }\n});\nconsole.log(results);\n```\n\n```\n# No API key needed to get started — add -H \"Authorization: Bearer $FIRECRAWL_API_KEY\" for higher rate limits:\ncurl -s -X POST \"https://api.firecrawl.dev/v2/search\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"query\": \"firecrawl\",\n    \"limit\": 3\n  }'\n```\n\n```\n# Search the web\nfirecrawl search \"firecrawl web scraping\" --limit 5 --pretty\n```\n\n**Response**\n\nSDKs will return the data object directly. cURL will return the complete payload.\n\nJSON\n\n```\n{\n  \"success\": true,\n  \"data\": {\n    \"web\": [\\\n      {\\\n        \"url\": \"https://www.firecrawl.dev/\",\\\n        \"title\": \"Firecrawl - The context API for AI agents\",\\\n        \"description\": \"The web crawling, scraping, and search API for AI. Built for scale. Firecrawl delivers the entire internet to AI agents and builders.\",\\\n        \"position\": 1\\\n      },\\\n      {\\\n        \"url\": \"https://github.com/firecrawl/firecrawl\",\\\n        \"title\": \"firecrawl/firecrawl: Turn entire websites into LLM-ready ... - GitHub\",\\\n        \"description\": \"Firecrawl is an API service that takes a URL, crawls it, and converts it into clean markdown or structured data.\",\\\n        \"position\": 2\\\n      },\\\n      ...\\\n    ],\n    \"images\": [\\\n      {\\\n        \"title\": \"Quickstart | Firecrawl\",\\\n        \"imageUrl\": \"https://mintlify.s3.us-west-1.amazonaws.com/firecrawl/logo/logo.png\",\\\n        \"imageWidth\": 5814,\\\n        \"imageHeight\": 1200,\\\n        \"url\": \"https://docs.firecrawl.dev/\",\\\n        \"position\": 1\\\n      },\\\n      ...\\\n    ],\n    \"news\": [\\\n      {\\\n        \"title\": \"Y Combinator startup Firecrawl is ready to pay $1M to hire three AI agents as employees\",\\\n        \"url\": \"https://techcrunch.com/2025/05/17/y-combinator-startup-firecrawl-is-ready-to-pay-1m-to-hire-three-ai-agents-as-employees/\",\\\n        \"snippet\": \"It's now placed three new ads on YC's job board for “AI agents only” and has set aside a $1 million budget total to make it happen.\",\\\n        \"date\": \"3 months ago\",\\\n        \"position\": 1\\\n      },\\\n      ...\\\n    ]\n  }\n}\n```\n\n## Scrape\n\nScrape any URL and get its content in markdown, HTML, or other formats. See the [Scrape feature docs](https://docs.firecrawl.dev/features/scrape) for all options.\n\nPython\n\nNode\n\ncURL\n\nCLI\n\n```\nfrom firecrawl import Firecrawl\n\nfirecrawl = Firecrawl(\n  # No API key needed to get started — add one for higher rate limits:\n  # api_key=\"fc-YOUR-API-KEY\",\n)\n\n# Scrape a website:\ndoc = firecrawl.scrape(\"https://firecrawl.dev\", formats=[\"markdown\", \"html\"])\nprint(doc)\n```\n\n```\nimport { Firecrawl } from 'firecrawl';\n\nconst firecrawl = new Firecrawl({\n  // No API key needed to get started — add one for higher rate limits:\n  // apiKey: \"fc-YOUR-API-KEY\",\n});\n\n// Scrape a website:\nconst doc = await firecrawl.scrape('https://firecrawl.dev', { formats: ['markdown', 'html'] });\nconsole.log(doc);\n```\n\n```\n# No API key needed to get started — add -H \"Authorization: Bearer $FIRECRAWL_API_KEY\" for higher rate limits:\ncurl -s -X POST \"https://api.firecrawl.dev/v2/scrape\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"url\": \"https://firecrawl.dev\",\n    \"formats\": [\"markdown\", \"html\"]\n  }'\n```\n\n```\n# Scrape a URL and get markdown\nfirecrawl https://firecrawl.dev\n\n# With multiple formats (returns JSON)\nfirecrawl https://firecrawl.dev --format markdown,html,links --pretty\n```\n\n**Response**\n\nSDKs will return the data object directly. cURL will return the payload exactly as shown below.\n\n```\n{\n  \"success\": true,\n  \"data\" : {\n    \"markdown\": \"Launch Week I is here! [See our Day 2 Release 🚀](https://www.firecrawl.dev/blog/launch-week-i-day-2-doubled-rate-limits)[💥 Get 2 months free...\",\\\n    \"html\": \"<!DOCTYPE html><html lang=\\\"en\\\" class=\\\"light\\\" style=\\\"color-scheme: light;\\\"><body class=\\\"__variable_36bd41 __variable_d7dc5d font-inter ...\",\\\n    \"metadata\": {\\\n      \"title\": \"Home - Firecrawl\",\\\n      \"description\": \"Firecrawl crawls and converts any website into clean markdown.\",\\\n      \"language\": \"en\",\\\n      \"keywords\": \"Firecrawl,Markdown,Data,Mendable,Langchain\",\\\n      \"robots\": \"follow, index\",\\\n      \"ogTitle\": \"Firecrawl\",\\\n      \"ogDescription\": \"The API to search, scrape, and interact with the web at scale.\",\\\n      \"ogUrl\": \"https://www.firecrawl.dev/\",\\\n      \"ogImage\": \"https://www.firecrawl.dev/og.png?123\",\\\n      \"ogLocaleAlternate\": [],\\\n      \"ogSiteName\": \"Firecrawl\",\\\n      \"sourceURL\": \"https://firecrawl.dev\",\\\n      \"statusCode\": 200,\\\n      \"contentType\": \"text/html\"\\\n    }\\\n  }\\\n}\\\n```\\\n\\\n## Interact\\\n\\\nScrape a page, then keep working with it: click buttons, fill forms, extract dynamic content, or navigate deeper. Describe what you want in plain English or write code for full control. See the [Interact feature docs](https://docs.firecrawl.dev/features/interact) for all options.\\\n\\\nPython\\\n\\\nNode\\\n\\\ncURL\\\n\\\nCLI\\\n\\\n```\\\nfrom firecrawl import Firecrawl\\\n\\\napp = Firecrawl(\\\n  # No API key needed to get started — add one for higher rate limits:\\\n  # api_key=\"fc-YOUR-API-KEY\",\\\n)\\\n\\\n# 1. Scrape Amazon's homepage\\\nresult = app.scrape(\"https://www.amazon.com\", formats=[\"markdown\"])\\\nscrape_id = result.metadata.scrape_id\\\n\\\n# 2. Interact — search for a product and get its price\\\napp.interact(scrape_id, prompt=\"Search for iPhone 16 Pro Max\")\\\nresponse = app.interact(scrape_id, prompt=\"Click on the first result and tell me the price\")\\\nprint(response.output)\\\n\\\n# 3. Stop the session\\\napp.stop_interaction(scrape_id)\\\n```\\\n\\\n```\\\nimport { Firecrawl } from 'firecrawl';\\\n\\\nconst app = new Firecrawl({\\\n  // No API key needed to get started — add one for higher rate limits:\\\n  // apiKey: 'fc-YOUR-API-KEY',\\\n});\\\n\\\n// 1. Scrape Amazon's homepage\\\nconst result = await app.scrape('https://www.amazon.com', { formats: ['markdown'] });\\\nconst scrapeId = result.metadata?.scrapeId;\\\n\\\n// 2. Interact — search for a product and get its price\\\nawait app.interact(scrapeId, { prompt: 'Search for iPhone 16 Pro Max' });\\\nconst response = await app.interact(scrapeId, { prompt: 'Click on the first result and tell me the price' });\\\nconsole.log(response.output);\\\n\\\n// 3. Stop the session\\\nawait app.stopInteraction(scrapeId);\\\n```\\\n\\\n```\\\n# 1. Scrape Amazon's homepage\\\n# No API key needed to get started — add -H \"Authorization: Bearer $FIRECRAWL_API_KEY\" for higher rate limits:\\\nRESPONSE=$(curl -s -X POST \"https://api.firecrawl.dev/v2/scrape\" \\\\\n  -H \"Content-Type: application/json\" \\\\\n  -d '{\"url\": \"https://www.amazon.com\", \"formats\": [\"markdown\"]}')\\\n\\\nSCRAPE_ID=$(echo $RESPONSE | jq -r '.data.metadata.scrapeId')\\\n\\\n# 2. Interact — search for a product and get its price\\\ncurl -s -X POST \"https://api.firecrawl.dev/v2/scrape/$SCRAPE_ID/interact\" \\\\\n  -H \"Content-Type: application/json\" \\\\\n  -d '{\"prompt\": \"Search for iPhone 16 Pro Max\"}'\\\n\\\ncurl -s -X POST \"https://api.firecrawl.dev/v2/scrape/$SCRAPE_ID/interact\" \\\\\n  -H \"Content-Type: application/json\" \\\\\n  -d '{\"prompt\": \"Click on the first result and tell me the price\"}'\\\n\\\n# 3. Stop the session\\\ncurl -s -X DELETE \"https://api.firecrawl.dev/v2/scrape/$SCRAPE_ID/interact\"\\\n```\\\n\\\n```\\\n# 1. Scrape Amazon's homepage (scrape ID is saved automatically)\\\nfirecrawl scrape https://www.amazon.com\\\n\\\n# 2. Interact — search for a product and get its price\\\nfirecrawl interact \"Search for iPhone 16 Pro Max\"\\\nfirecrawl interact \"Click on the first result and tell me the price\"\\\n\\\n# 3. Stop the session\\\nfirecrawl interact stop\\\n```\\\n\\\n**Response**\\\n\\\nResponse\\\n\\\n```\\\n{\\\n  \"success\": true,\\\n  \"cdpUrl\": \"wss://hangar.firecrawl.dev/cdp?token=...\",\\\n  \"liveViewUrl\": \"https://hangar.firecrawl.dev/live#...\",\\\n  \"interactiveLiveViewUrl\": \"https://hangar.firecrawl.dev/live#...\",\\\n  \"output\": \"The iPhone 16 Pro Max (256GB) is priced at $1,199.00.\",\\\n  \"exitCode\": 0,\\\n  \"killed\": false\\\n}\\\n```\\\n\\\n## Alexandria\\\n\\\nDiscover a data tool, check its inputs and pricing, then run it. Same key as everything above. See the [Alexandria docs](https://docs.firecrawl.dev/features/alexandria) for finding tools, pricing and provider terms.\\\n\\\nPython\\\n\\\nNode\\\n\\\nCLI\\\n\\\n```\\\nfrom firecrawl import Firecrawl\\\n\\\nfirecrawl = Firecrawl(api_key=\"fc-YOUR-API-KEY\")\\\n\\\n# Discover data tools alongside web results.\\\nresult = firecrawl.search(\\\n    \"podcast conversations about AI agents\",\\\n    sources=[\"web\", \"alexandria\"],\\\n    limit=2,\\\n)\\\n\\\n# Run a tool with the inputs from its contract.\\\nepisodes = firecrawl.scrape(\\\n    alexandria={\\\n        \"provider\": \"particle\",\\\n        \"capability\": \"podcasts/episodes/search\",\\\n        \"options\": {\\\n            \"semantic_search\": \"AI agents\",\\\n            \"limit\": 2,\\\n        },\\\n    },\\\n)\\\nprint(episodes.alexandria[0].data)\\\n```\\\n\\\n```\\\nimport { Firecrawl } from 'firecrawl';\\\n\\\nconst firecrawl = new Firecrawl({ apiKey: \"fc-YOUR-API-KEY\" });\\\n\\\n// Discover data tools alongside web results.\\\nconst result = await firecrawl.search(\\\n  \"podcast conversations about AI agents\",\\\n  {\\\n    sources: [\"web\", \"alexandria\"],\\\n    limit: 2,\\\n  },\\\n);\\\n\\\n// Run a tool with the inputs from its contract.\\\nconst episodes = await firecrawl.scrape({\\\n  alexandria: {\\\n    provider: \"particle\",\\\n    capability: \"podcasts/episodes/search\",\\\n    options: {\\\n      semantic_search: \"AI agents\",\\\n      limit: 2,\\\n    },\\\n  },\\\n});\\\n\\\nconsole.log(episodes.alexandria[0].data);\\\n```\\\n\\\n```\\\n# Find tools alongside web results.\\\nfirecrawl search \"podcast conversations about AI agents\" --sources web,alexandria --domain-tools --limit 2\\\n\\\n# Inspect inputs and pricing.\\\nfirecrawl find-tools --options '{\"providers\":[\"particle\"],\"level\":\"tools\",\"expand\":[\"options\",\"response\"]}' --include-costs\\\n\\\n# Run the tool.\\\nfirecrawl scrape particle/podcasts/episodes/search --options '{\"keyword_search\":\"AI agents\",\"limit\":2}'\\\n```\\\n\\\n---\\\n\\\n## More capabilities\\\n\\\n## Agent\\\n\\\nAutonomous web data gathering powered by AI\\\n\\\n## Interact\\\n\\\nClick, fill forms, extract dynamic content\\\n\\\n## Webhooks\\\n\\\nAsync event delivery\\\n\\\n## Browser Sandbox\\\n\\\nManaged browser sessions for interactive workflows\\\n\\\n## Parse\\\n\\\nTurn local PDFs, DOCX, XLSX, HTML, and more into Markdown or structured JSON\\\n\\\n## Map\\\n\\\nDiscover all URLs on a website\\\n\\\n## Crawl\\\n\\\nRecursively gather content from entire sites\\\n\\\n---\\\n\\\n## Resources\\\n\\\n## API Reference\\\n\\\nComplete API documentation with interactive examples\\\n\\\n## SDKs\\\n\\\nPython, Node.js, CLI, and community SDKs\\\n\\\n## Open Source\\\n\\\nSelf-host Firecrawl or contribute to the project\\\n\\\n## Integrations\\\n\\\nLangChain, LlamaIndex, OpenAI, and more\\\n\\\n[Suggest edits](https://github.com/firecrawl/firecrawl-docs/edit/main/introduction.mdx)[Raise issue](https://github.com/firecrawl/firecrawl-docs/issues/new?title=Issue%20on%20docs&body=Path:%20/introduction)\\\n\\\nFirecrawl Support Agent\\\n\\\nLoading the chat…\\\n\\\nTry again\\\n\\\nOr email us at [help@firecrawl.com](mailto:help@firecrawl.com)."
+              }
+            ]
+          }
+        }
+      },
+      "recorded_at": "2026-12-14T19:42:25Z",
+      "upstream": "http://127.0.0.1:3002"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "replaycrawl": 1,
+  "key": "cc0c584b593ca11c",
+  "method": "POST",
+  "path": "/v2/search",
+  "request": {
+    "query": "",
+    "body": {
+      "query": "firecrawl v2 api",
+      "limit": 2,
+      "origin": "python-sdk@4.62.0"
+    }
+  },
+  "exchanges": [
+    {
+      "response": {
+        "status": 200,
+        "content_type": "application/json; charset=utf-8",
+        "body": {
+          "json": {
+            "success": true,
+            "data": {
+              "web": [
+                {
+                  "url": "https://docs.firecrawl.dev/api-reference/v2-introduction",
+                  "title": "Introduction - Firecrawl Docs",
+                  "description": "# Introduction\n## [Navigate to header: Features](https://docs.firecrawl.dev/api-reference/v2-introduction#features) Features\n[**Parse** \\\n\\\nUpload files and parse them into markdown or other formats.](https://docs.firecrawl.dev/api-reference/endpoint/parse)\n\n[**Agent** \\\n\\\nAutonomous web data gathering powered by AI.](https://docs.firecrawl.dev/api-reference/endpoint/agent)\n\n## [Navigate to header: Authentication](https://docs.firecrawl.dev/api-reference/v2-introduction#authentication) Authentication\nA few endpoints, including `/v2/scrape`, `/v2/search` and `/v2/parse`, also work without a key, with limits.\n\n## [Navigate to header: 429 responses](https://docs.firecrawl.dev/api-reference/v2-introduction#429-responses) 429 responses\nWhen you exceed your plan’s rate or concurrency limits, the API returns a `429` status code.\n\nIt connects your agents to the web, and to Alexandria, our library of everything else. Use Firecrawl for any question that needs current or sourced facts, like companies, people, laws, filings, papers, prices, or any page on the web. Connect through the MCP server, the CLI, the SDKs or the API, all with one key. _jsx(MDXLayout, {\\n ...props,\\n children: _jsx(_createMdxContent, {\\n ...props\\n })\\n }) : _createMdxContent(props);\\n}\\nreturn {\\n default: MDXContent\\n};\\n\",\"frontmatter\":{},\"scope\":{}},\"pageType\":\"default\",\"mdx\":{\"mdxSource\":{\"compiledSource\":\"\\\"use strict\\\";const{Fragment:_Fragment,jsx:_jsx,jsxs:_jsxs}=arguments[0];const{useMDXComponents:_provideComponents}=arguments[0];function _createMdxContent(props){const _components={a:`a`,code:`code`,p:`p`,pre:`pre`,span:`span`,strong:`strong`,..._provideComponents(),...props.components},{Card,CardGroup,CodeBlock,CodeGroup,Heading,Note}=_components;if(! See `,_jsx(_components.a,{href:`/authentication#no-api-key-keyless`,children:`No API key (keyless)`}),` for the full list.`]}),`\\n`,_jsxs(_components.p,{children:[`To let users connect their own Firecrawl account to your app instead, use `,_jsx(_components.a,{href:`/oauth`,children:`OAuth for apps`}),`. `,_jsx(_components.a,{href:`/authentication`,children:`Authentication`}),` compares every option.`]}),`\\n`,_jsxs(_components.p,{children:[`If you are an agent without an API key, start with `,_jsx(_components.a,{href:`/ai-onboarding#get-credentials`,children:`Get credentials`}),`. Codes in the `,_jsx(_components.code,{children:`2xx`}),` range indicate success, `,_jsx(_components.code,{children:`4xx`}),` codes indicate client errors, and `,_jsx(_components.code,{children:`5xx`}),` codes indicate server errors.`]}),`\\n`,_jsxs(_components.p,{children:[`See `,_jsx(_components.a,{href:`/api-reference/errors`,children:`Errors`}),` for the full reference, including the `,_jsx(_components.code,{children:`error`}),` string returned for each failure mode, retry guidance, and a copy-pasteable backoff snippet.`]}),`\\n`,_jsx(Heading,{level:`2`,id:`429-responses`,children:`429 responses`}),`\\n`,_jsxs(_components.p,{children:[`When you exceed your plan’s rate or concurrency limits, the API returns a `,_jsx(_components.code,{children:`429`}),` status code. _jsx(MDXLayout,{...props,children:_jsx(_createMdxContent,{...props})}):_createMdxContent(props)}return{default:MDXContent};function _missingMdxReference(id,component){throw new Error(`Expected `+(component? p){try{p=localStorage.getItem(\\\"isDarkMode\\\")}catch(e){}if(p==='true')p='dark';else if(p==='false')p='light';if(p! dark':'light'):p;d.classList.remove(r==='dark'?'",
+                  "position": 1
+                },
+                {
+                  "url": "https://docs.firecrawl.dev/introduction",
+                  "title": "Introduction | Firecrawl",
+                  "description": "# Introduction\nIt’s one account and one key, and it works in the tools you already use.Connect through the [MCP server](https://docs.firecrawl.dev/mcp-server), the [CLI](https://docs.firecrawl.dev/sdks/cli), the [SDKs](https://docs.firecrawl.dev/sdks/overview) or the [API](https://docs.firecrawl.dev/api-reference/v2-introduction), all with one key.\n\n## [Navigate to header: What can Firecrawl do?](https://docs.firecrawl.dev/introduction#what-can-firecrawl-do) What can Firecrawl do?\n### [Navigate to header: Why Firecrawl?](https://docs.firecrawl.dev/introduction#why-firecrawl) Why Firecrawl?\n- **Works where your agent works**: The [MCP server](https://docs.firecrawl.dev/mcp-server), [CLI](https://docs.firecrawl.dev/sdks/cli), [SDKs](https://docs.firecrawl.dev/sdks/overview) and [API](https://docs.firecrawl.dev/api-reference/v2-introduction) all use the same key.",
+                  "position": 2
+                }
+              ]
+            },
+            "id": "01a27614-103c-776f-8898-b351235639d5",
+            "creditsUsed": 2
+          }
+        }
+      },
+      "recorded_at": "2026-12-14T19:42:36Z",
+      "upstream": "https://api.firecrawl.dev"
+    }
+  ]
+}
